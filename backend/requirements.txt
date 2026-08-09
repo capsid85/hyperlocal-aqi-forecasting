@@ -1,0 +1,10 @@
+pandas
+numpy
+statsmodels
+lightgbm
+scikit-learn
+fastapi
+uvicorn
+requests
+aiohttp
+python-dotenv
